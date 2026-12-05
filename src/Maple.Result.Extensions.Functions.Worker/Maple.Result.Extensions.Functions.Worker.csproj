@@ -8,9 +8,8 @@
 
     <PackageId>Maple.Result.Extensions.Functions.Worker</PackageId>
     <Title>Provides mapping of the Maple.Result to the Azure Functions isolated worker HttpResponseData.</Title>
-    <Description>Provides mapping of the Maple.Result to the Azure Functions isolated worker HttpResponseData.</Description>
+    <Description>Maps Maple.Result to the HttpResponseData of Azure Functions (isolated worker model).</Description>
     <Authors>Tom Maple</Authors>
-    <PublisherName>Tom Maple</PublisherName>
     <PackageIcon>icon.png</PackageIcon>
     <PackageTags>Result;Error;RFC-9457;RFC-7807;AzureFunctions;Azure Functions;isolated worker model</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
