@@ -4,11 +4,15 @@ namespace Maple.Result.Extensions.Functions.Worker.Tests.Unit.TestingInfrastruct
 
 public sealed record TestValue
 {
+    #region constructors
+
     public TestValue(int id, string name)
     {
         Id = id;
         Name = name;
     }
+
+    #endregion
 
     [JsonPropertyName("id")]
     public int Id { get; init; }
